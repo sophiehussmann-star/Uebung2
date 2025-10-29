@@ -5,7 +5,7 @@ package P2;
 public class P2_main
 {
     public static void main(String[] args) {
-        int i = 7;
+        int i = 10;
         boolean b = false;
 
         if (i>10) {
